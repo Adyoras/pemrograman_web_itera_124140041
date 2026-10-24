@@ -53,9 +53,9 @@ npm run build
 
 ![Halaman koleksi Rak Cerita](screenshot-home.png)
 
-### Hasil unit test
+### Hasil unit test di terminal
 
-Pengujian terakhir dijalankan dengan `npm test`: 8 file test dan 12 test lulus.
+![Hasil unit test npm test di terminal](screenshot-test.png)
 
 ## Struktur Folder
 
@@ -72,5 +72,6 @@ muhammadadityadhaniputra_124140041_pertemuan3/
 │   ├── test/
 │   └── tests/
 ├── screenshot-home.png
+├── screenshot-test.png
 └── README.md
 ```
