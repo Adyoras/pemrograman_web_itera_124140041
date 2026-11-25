@@ -1,0 +1,1 @@
+"""Riwayat perubahan tabel database."""
